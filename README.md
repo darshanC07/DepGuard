@@ -7,6 +7,8 @@ tools ask *"is this package safe?"* — DepGuard also asks the question they don
 
 > **Is this the right package to install in the first place?**
 
+[Project website](https://prachidashrath.github.io/DepGuard/)
+
 AI assistants hallucinate package names (slopsquatting), developers typo real
 names (typosquatting), and maintainers get phished (takeovers). DepGuard sits
 between you and the registry and returns an explainable **ALLOW / WARN / BLOCK**
